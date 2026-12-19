@@ -1,0 +1,8 @@
+@model McpManager.Web.Portal.Dtos.Auth.LoginDto
+
+<form asp-action="Login" asp-controller="Auth" id="loginForm" method="post">
+    @Html.AntiForgeryToken()
+    <input asp-for="Email" />
+    <input asp-for="Password" type="password" />
+    <button id="loginBtn" type="submit">Continue</button>
+</form>
